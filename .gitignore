@@ -1,0 +1,6 @@
+# Raw GBIF download is 1.2 GB
+gbif_download/
+# Sightings can include home addresses
+load_reports.sql
+__pycache__/
+.env
